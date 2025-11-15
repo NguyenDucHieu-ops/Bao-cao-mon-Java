@@ -8,7 +8,7 @@ Trang web bán hàng thể thao (E-commerce) được xây dựng bằng Spring 
 
 Dự án đã hoàn thành các chức năng cơ bản (Quản lý CRUD cho Sản phẩm, Danh mục, User) và các chức năng nâng cao sau (vượt yêu cầu của phiếu điểm):
 
-1.  **Admin Dashboard & Thống kê "Thật"**:
+1.  **Admin Dashboard & Thống kê :
     * Trang Dashboard (`/admin`) hiển thị các số liệu thống kê **"thật" 100%** (Tổng đơn hàng, Tổng sản phẩm, Tổng khách hàng, Đơn chờ xử lý) được lấy trực tiếp từ CSDL qua API `GET /api/dashboard/stats`.
     * Hiển thị danh sách "5 Đơn hàng mới nhất" và "5 Sản phẩm mới thêm" (từ API `/latest`).
 
@@ -82,7 +82,7 @@ Dự án đã hoàn thành các chức năng cơ bản (Quản lý CRUD cho Sả
         spring.mail.properties.mail.smtp.auth=true
         spring.mail.properties.mail.smtp.starttls.enable=true
         ```
-    * (Tùy chọn) Import file `database.sql` (nếu có) vào CSDL. Nếu không, `ddl-auto=update` sẽ tự tạo bảng.
+`ddl-auto=update` sẽ tự tạo bảng.
     * Chạy file `DemoApplication.java`.
     * API sẽ chạy ở: `http://localhost:8080`
 
@@ -118,10 +118,10 @@ Dự án đã hoàn thành các chức năng cơ bản (Quản lý CRUD cho Sả
 *(Bạn cần tạo các tài khoản này bằng tay trong CSDL hoặc qua API đăng ký)*
 
 * **Tài khoản Admin:**
-    * Username: `admin`
-    * Password: `admin123`
+    * Username: `admin5`
+    * Password: `123456`
 * **Tài khoản User (Khách hàng):**
-    * Username: `user`
+    * Username: `kia56`
     * Password: `123456`
 
 ---
@@ -129,9 +129,7 @@ Dự án đã hoàn thành các chức năng cơ bản (Quản lý CRUD cho Sả
 ## 6. Triển khai & Quản lý mã nguồn (Git)
 
 * **Triển khai:**
-    * **Frontend (React):** Deploy tự động qua **Netlify/Vercel** khi push lên GitHub.
-    * **Backend (Spring Boot):** Deploy tự động qua **Render/Heroku** khi push lên GitHub.
-    * Cần cấu hình các biến môi trường (DB_URL, JWT_SECRET, SPRING_MAIL_PASSWORD...) trên dịch vụ deploy.
+
 * **Sử dụng GitHub:**
     * Tạo branch mới cho mỗi tính năng: `git checkout -b feature/ten-chuc-nang`
     * Commit & Push: `git commit -m "feat: Thêm chức năng Dashboard"` và `git push origin feature/ten-chuc-nang`
@@ -139,4 +137,4 @@ Dự án đã hoàn thành các chức năng cơ bản (Quản lý CRUD cho Sả
 
 ---
 
-**Tác giả:** NguyenDucHieu_2123110416
+ NguyenDucHieu_2123110416
